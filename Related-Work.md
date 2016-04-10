@@ -1,0 +1,7 @@
+# Related Work
+
+### Hinged Dissection
+
+* [Hinged Dissections Exist](http://web.mit.edu/tabbott/www/papers/hinged.pdf) by Abbott, Demaine, et al.
+* [Hinged Dissection of the Alphabet](http://erikdemaine.org/papers/HingedAlphabet/paper.pdf) by Demaine and Demaine.
+
