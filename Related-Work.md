@@ -1,6 +1,7 @@
 ## Equidecomposable Polygons
 
 * [Chris Tralie's](http://www.ctralie.com/Teaching/COMPSCI290/Lectures/Intro/) explanation (Math 290 @ Duke). 
+* Area-preserving piecewise-affine transformations by Alan Saalfeld.
 
 ## Hinged Dissection
 
